@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yamanlar Oto Ekspertiz Ferdi GÖKÇE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Yamanlar Oto Ekspertiz Ferdi GÖKÇE</h1>
+
+  <form id="carForm">
+    <label>Marka: <input type="text" id="brand" required></label><br>
+    <label>Model: <input type="text" id="model" required></label><br>
+    <label>Yıl: <input type="number" id="year" required></label><br>
+    <label>Yakıt: 
+      <select id="fuel">
+        <option value="Benzin">Benzin</option>
+        <option value="Dizel">Dizel</option>
+      </select>
+    </label><br>
+    <label>Vites: 
+      <select id="gearbox">
+        <option value="Manuel">Manuel</option>
+        <option value="Otomatik">Otomatik</option>
+        <option value="DSG">DSG</option>
+      </select>
+    </label><br>
+    <label>Motor Kodu: <input type="text" id="engineCode"></label><br>
+    <label>Turbo: <input type="checkbox" id="turbo"></label><br>
+    <button type="submit">Analiz Et</button>
+  </form>
+
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

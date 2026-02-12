@@ -1,0 +1,59 @@
+{
+  "Volkswagen": {
+    "risks": [
+      {
+        "tech": "DSG",
+        "risk": "DSG mekatronik arızası",
+        "level": "Yüksek",
+        "score": 5
+      },
+      {
+        "tech": "TSI",
+        "risk": "TSI motorlarda yağ tüketimi",
+        "level": "Orta",
+        "score": 3
+      }
+    ]
+  },
+  "BMW": {
+    "risks": [
+      {
+        "tech": "N47",
+        "risk": "Zincir kopma riski",
+        "level": "Kritik",
+        "score": 10
+      }
+    ]
+  },
+  "Ford": {
+    "risks": [
+      {
+        "tech": "Powershift",
+        "risk": "Kavrama ve beyin arızası",
+        "level": "Yüksek",
+        "score": 5
+      }
+    ]
+  },
+  "Peugeot": {
+    "risks": [
+      {
+        "tech": "PureTech",
+        "risk": "Yağ içinde çalışan triger kayışı",
+        "level": "Kritik",
+        "score": 10
+      }
+    ]
+  },
+  "Renault": {
+    "risks": [
+      {
+        "tech": "1.5 dCi",
+        "risk": "Enjektör ve yatak sarma riski",
+        "level": "Yüksek",
+        "score": 5
+      }
+    ]
+  }
+}
+

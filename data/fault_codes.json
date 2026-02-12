@@ -1,0 +1,32 @@
+{
+  "P0171": {
+    "title": "Karışım fakir",
+    "systems": ["Yakıt", "Emisyon"],
+    "common_causes": [
+      "Vakum kaçağı",
+      "MAF sensörü arızası",
+      "Yakıt basıncı düşüklüğü"
+    ],
+    "risk_level": "Orta",
+    "severity_score": 4,
+    "affected": {
+      "fuel": ["Benzin"],
+      "engines": ["TSI", "PureTech"]
+    }
+  },
+
+  "P2002": {
+    "title": "DPF verimsizliği",
+    "systems": ["Egzoz", "Emisyon"],
+    "common_causes": [
+      "Kısa mesafe kullanım",
+      "DPF doluluğu",
+      "EGR arızası"
+    ],
+    "risk_level": "Yüksek",
+    "severity_score": 7,
+    "affected": {
+      "fuel": ["Dizel"]
+    }
+  }
+}

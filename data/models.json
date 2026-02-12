@@ -1,0 +1,32 @@
+{
+  "Ford": {
+    "Focus": [
+      {
+        "years": [2005, 2010],
+        "risks": [
+          { "risk": "Zincir aşınması", "score": 5, "level": "Orta" },
+          { "risk": "Turbo yağ sızıntısı", "score": 4, "level": "Orta" }
+        ]
+      }
+    ],
+    "Mondeo": [
+      {
+        "years": [2008, 2015],
+        "risks": [
+          { "risk": "Enjektör arızası", "score": 6, "level": "Yüksek" }
+        ]
+      }
+    ]
+  },
+  "BMW": {
+    "320d": [
+      {
+        "years": [2010, 2015],
+        "risks": [
+          { "risk": "Zincir kopması", "score": 10, "level": "Kritik" }
+        ]
+      }
+    ]
+  }
+}
+

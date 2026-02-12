@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  color: #222;
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+#result {
+  margin-top: 20px;
+}
+
+.online {
+  border-left: 4px solid blue;
+  background-color: #e6f0ff;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.offline {
+  border-left: 4px solid red;
+  background-color: #ffe6e6;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.tick {
+  color: blue;
+  font-weight: bold;
+  margin-left: 5px;
+}

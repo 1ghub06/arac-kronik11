@@ -1,0 +1,306 @@
+{
+  "online_issues": [
+    {
+      "id": "001",
+      "trigger": { "brand": "Ford", "model": "Focus", "year": 2017, "fuel": "Dizel", "gearbox": "Otomatik", "turbo": true },
+      "issue": "DPF ve EGR tıkanma riski",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Performans düşüşü", "Duman çıkışı"],
+      "recommendations": ["Yetkili serviste DPF temizliği", "Kısa mesafe kullanımını azalt"],
+      "online": true
+    },
+    {
+      "id": "002",
+      "trigger": { "brand": "BMW", "model": "320d", "year": 2015, "fuel": "Dizel", "gearbox": "Otomatik", "turbo": true },
+      "issue": "EGR tıkanması ve karbon birikimi",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Motor gücü düşer", "Egzozdan siyah duman çıkar"],
+      "recommendations": ["EGR temizliği", "Yetkili serviste motor kontrolü"],
+      "online": true
+    },
+    {
+      "id": "003",
+      "trigger": { "brand": "Audi", "model": "A4", "year": 2018, "fuel": "Benzin", "gearbox": "DSG", "turbo": true },
+      "issue": "Turbo wastegate ve yağ tüketimi riski",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Performans düşüşü", "Turbo sesinde değişiklik"],
+      "recommendations": ["Yetkili serviste turbo kontrolü", "Düzenli motor yağı değişimi"],
+      "online": true
+    },
+    {
+      "id": "004",
+      "trigger": { "brand": "Mercedes", "model": "C200", "year": 2016, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": true },
+      "issue": "Triger kayışı aşınması",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Motor çalışmaz", "Ters zamanlama sesleri"],
+      "recommendations": ["Triger kayışını değiştir", "Yetkili serviste kontrol"],
+      "online": true
+    },
+    {
+      "id": "005",
+      "trigger": { "brand": "Volkswagen", "model": "Golf", "year": 2019, "fuel": "Benzin", "gearbox": "DSG", "turbo": true },
+      "issue": "DSG şanzıman vuruntu",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Vites değişiminde sarsıntı", "Performans düşüşü"],
+      "recommendations": ["Şanzıman yağı değişimi", "Yetkili serviste kontrol"],
+      "online": true
+    },
+    {
+      "id": "006",
+      "trigger": { "brand": "Toyota", "model": "Corolla", "year": 2017, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Supaplarda karbon birikimi",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Motor zor çalışır", "Yakıt tüketimi artar"],
+      "recommendations": ["Motor temizliği", "Yakıt kalitesine dikkat et"],
+      "online": true
+    },
+    {
+      "id": "007",
+      "trigger": { "brand": "Honda", "model": "Civic", "year": 2018, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Zincir gergisi gevşeme riski",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Tıkırtı sesi", "Performans düşüşü"],
+      "recommendations": ["Motor zinciri kontrolü", "Yetkili serviste değişim"],
+      "online": true
+    },
+    {
+      "id": "008",
+      "trigger": { "brand": "Renault", "model": "Megane", "year": 2016, "fuel": "Dizel", "gearbox": "Manuel", "turbo": true },
+      "issue": "DPF tıkanması",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Performans düşüşü", "Duman çıkışı"],
+      "recommendations": ["DPF temizliği", "Kısa mesafe kullanımını azalt"],
+      "online": true
+    },
+    {
+      "id": "009",
+      "trigger": { "brand": "Peugeot", "model": "308", "year": 2017, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": true },
+      "issue": "Turbo arızası",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Performans düşüşü", "Turbo sesinde değişiklik"],
+      "recommendations": ["Yetkili serviste turbo kontrolü", "Motor yağı düzenli değiştir"],
+      "online": true
+    },
+    {
+      "id": "010",
+      "trigger": { "brand": "Opel", "model": "Astra", "year": 2018, "fuel": "Dizel", "gearbox": "Manuel", "turbo": true },
+      "issue": "EGR tıkanması",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Performans düşüşü", "Duman çıkışı"],
+      "recommendations": ["EGR temizliği", "Yetkili serviste kontrol"],
+      "online": true
+    },
+    {
+      "id": "011",
+      "trigger": { "brand": "Skoda", "model": "Octavia", "year": 2019, "fuel": "Benzin", "gearbox": "DSG", "turbo": true },
+      "issue": "DSG vuruntu",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Vites değişiminde sarsıntı", "Performans düşüşü"],
+      "recommendations": ["Şanzıman kontrolü", "Yağ değişimi"],
+      "online": true
+    },
+    {
+      "id": "012",
+      "trigger": { "brand": "Hyundai", "model": "i30", "year": 2017, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Supaplarda karbon birikimi",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Motor zor çalışır", "Yakıt tüketimi artar"],
+      "recommendations": ["Motor temizliği", "Yakıt kalitesine dikkat et"],
+      "online": true
+    },
+    {
+      "id": "013",
+      "trigger": { "brand": "Kia", "model": "Ceed", "year": 2018, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Zincir gergisi gevşeme riski",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Tıkırtı sesi", "Performans düşüşü"],
+      "recommendations": ["Motor zinciri kontrolü", "Yetkili serviste değişim"],
+      "online": true
+    },
+    {
+      "id": "014",
+      "trigger": { "brand": "Seat", "model": "Leon", "year": 2019, "fuel": "Benzin", "gearbox": "DSG", "turbo": true },
+      "issue": "DSG şanzıman vuruntu",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Vites değişiminde sarsıntı", "Performans düşüşü"],
+      "recommendations": ["Şanzıman kontrolü", "Yağ değişimi"],
+      "online": true
+    },
+    {
+      "id": "015",
+      "trigger": { "brand": "Nissan", "model": "Qashqai", "year": 2018, "fuel": "Dizel", "gearbox": "Otomatik", "turbo": true },
+      "issue": "DPF tıkanması",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Performans düşüşü", "Duman çıkışı"],
+      "recommendations": ["DPF temizliği", "Kısa mesafe kullanımını azalt"],
+      "online": true
+    },
+    {
+      "id": "016",
+      "trigger": { "brand": "Mazda", "model": "3", "year": 2017, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Supaplarda karbon birikimi",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Motor zor çalışır", "Yakıt tüketimi artar"],
+      "recommendations": ["Motor temizliği", "Yakıt kalitesine dikkat et"],
+      "online": true
+    },
+    {
+      "id": "017",
+      "trigger": { "brand": "Mitsubishi", "model": "Lancer", "year": 2016, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Zincir gergisi gevşeme riski",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Tıkırtı sesi", "Performans düşüşü"],
+      "recommendations": ["Motor zinciri kontrolü", "Yetkili serviste değişim"],
+      "online": true
+    },
+    {
+      "id": "018",
+      "trigger": { "brand": "Citroen", "model": "C4", "year": 2019, "fuel": "Dizel", "gearbox": "Otomatik", "turbo": true },
+      "issue": "EGR tıkanması",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Performans düşüşü", "Duman çıkışı"],
+      "recommendations": ["EGR temizliği", "Yetkili serviste kontrol"],
+      "online": true
+    },
+    {
+      "id": "019",
+      "trigger": { "brand": "Fiat", "model": "Tipo", "year": 2018, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Supaplarda karbon birikimi",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Motor zor çalışır", "Yakıt tüketimi artar"],
+      "recommendations": ["Motor temizliği", "Yakıt kalitesine dikkat et"],
+      "online": true
+    },
+    {
+      "id": "020",
+      "trigger": { "brand": "Volvo", "model": "S60", "year": 2017, "fuel": "Dizel", "gearbox": "Otomatik", "turbo": true },
+      "issue": "Turbo wastegate arızası",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Turbo sesinde değişiklik", "Performans düşüşü"],
+      "recommendations": ["Yetkili serviste turbo kontrolü", "Motor yağı düzenli değişimi"],
+      "online": true
+    },
+    {
+      "id": "021",
+      "trigger": { "brand": "Ford", "model": "Mondeo", "year": 2016, "fuel": "Dizel", "gearbox": "Otomatik", "turbo": true },
+      "issue": "EGR tıkanması",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Performans düşüşü", "Duman çıkışı"],
+      "recommendations": ["EGR temizliği", "Yetkili serviste kontrol"],
+      "online": true
+    },
+    {
+      "id": "022",
+      "trigger": { "brand": "BMW", "model": "520d", "year": 2017, "fuel": "Dizel", "gearbox": "Otomatik", "turbo": true },
+      "issue": "DPF tıkanması",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Duman çıkışı", "Performans düşüşü"],
+      "recommendations": ["DPF temizliği", "Yetkili serviste kontrol"],
+      "online": true
+    },
+    {
+      "id": "023",
+      "trigger": { "brand": "Audi", "model": "A6", "year": 2018, "fuel": "Benzin", "gearbox": "DSG", "turbo": true },
+      "issue": "Turbo arızası",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Performans düşüşü", "Turbo sesinde değişiklik"],
+      "recommendations": ["Yetkili serviste turbo kontrolü", "Motor yağı düzenli değişimi"],
+      "online": true
+    },
+    {
+      "id": "024",
+      "trigger": { "brand": "Mercedes", "model": "E200", "year": 2017, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": true },
+      "issue": "Triger kayışı aşınması",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Motor çalışmaz", "Ters zamanlama sesi"],
+      "recommendations": ["Triger kayışını değiştir", "Yetkili serviste kontrol"],
+      "online": true
+    },
+    {
+      "id": "025",
+      "trigger": { "brand": "Volkswagen", "model": "Passat", "year": 2018, "fuel": "Benzin", "gearbox": "DSG", "turbo": true },
+      "issue": "DSG şanzıman vuruntu",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Vites değişiminde sarsıntı", "Performans düşüşü"],
+      "recommendations": ["Şanzıman kontrolü", "Yağ değişimi"],
+      "online": true
+    },
+    {
+      "id": "026",
+      "trigger": { "brand": "Toyota", "model": "Corolla", "year": 2019, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Supaplarda karbon birikimi",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Motor zor çalışır", "Yakıt tüketimi artar"],
+      "recommendations": ["Motor temizliği", "Yakıt kalitesine dikkat et"],
+      "online": true
+    },
+    {
+      "id": "027",
+      "trigger": { "brand": "Honda", "model": "Civic", "year": 2019, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Zincir gergisi gevşeme riski",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Tıkırtı sesi", "Performans düşüşü"],
+      "recommendations": ["Motor zinciri kontrolü", "Yetkili serviste değişim"],
+      "online": true
+    },
+    {
+      "id": "028",
+      "trigger": { "brand": "Renault", "model": "Clio", "year": 2018, "fuel": "Dizel", "gearbox": "Manuel", "turbo": true },
+      "issue": "DPF tıkanması",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Performans düşüşü", "Duman çıkışı"],
+      "recommendations": ["DPF temizliği", "Kısa mesafe kullanımını azalt"],
+      "online": true
+    },
+    {
+      "id": "029",
+      "trigger": { "brand": "Peugeot", "model": "208", "year": 2019, "fuel": "Benzin", "gearbox": "Otomatik", "turbo": true },
+      "issue": "Turbo arızası",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Performans düşüşü", "Turbo sesinde değişiklik"],
+      "recommendations": ["Yetkili serviste turbo kontrolü", "Motor yağı düzenli değişimi"],
+      "online": true
+    },
+    {
+      "id": "030",
+      "trigger": { "brand": "Opel", "model": "Corsa", "year": 2018, "fuel": "Dizel", "gearbox": "Manuel", "turbo": true },
+      "issue": "EGR tıkanması",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Performans düşüşü", "Duman çıkışı"],
+      "recommendations": ["EGR temizliği", "Yetkili serviste kontrol"],
+      "online": true
+    }
+  ]
+}
+
+

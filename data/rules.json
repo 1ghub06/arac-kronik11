@@ -1,0 +1,39 @@
+[
+  {
+    "id": "turbo_benzin",
+    "condition": {
+      "fuel": "Benzin",
+      "turbo": true
+    },
+    "risk": "Turbo wastegate ve yağ tüketimi riski",
+    "level": "Orta",
+    "score": 3
+  },
+  {
+    "id": "dizel_euro6",
+    "condition": {
+      "fuel": "Dizel"
+    },
+    "risk": "DPF ve EGR tıkanma riski",
+    "level": "Orta",
+    "score": 3
+  },
+  {
+    "id": "dct",
+    "condition": {
+      "gearbox": ["DSG", "DCT"]
+    },
+    "risk": "Kavrama ve mekatronik arızası",
+    "level": "Yüksek",
+    "score": 5
+  },
+  {
+    "id": "gdi",
+    "condition": {
+      "injection": "GDI"
+    },
+    "risk": "Supaplarda karbon birikimi",
+    "level": "Orta",
+    "score": 3
+  }
+]

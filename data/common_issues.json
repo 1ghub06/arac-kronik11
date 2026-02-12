@@ -1,0 +1,21 @@
+[
+  {
+    "trigger": { "fuel": "Dizel", "gearbox": "DSG", "turbo": true },
+    "issue": "DPF tıkanması",
+    "level": "Yüksek",
+    "score": 7,
+    "symptoms": ["DPF ışığı yanar", "Performans düşer"],
+    "recommendations": ["Yetkili serviste kontrol ettir", "Kısa mesafe kullanımını azalt"],
+    "id": "9d61"
+  },
+  {
+    "trigger": { "fuel": "Benzin", "gearbox": "Manuel", "turbo": false },
+    "issue": "Motor yağ tüketimi artışı",
+    "level": "Orta",
+    "score": 4,
+    "symptoms": ["Motor yağ göstergesi düşer", "Egzozdan duman çıkar"],
+    "recommendations": ["Motor yağ seviyesini sık kontrol et", "Yetkili serviste yağ sızıntısı kontrolü yap"],
+    "id": "a2e6"
+  }
+]
+

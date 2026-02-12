@@ -1,0 +1,47 @@
+{
+  "N47": {
+    "brand": "BMW",
+    "turbo": true,
+    "risk": "Zincir kopma riski",
+    "details": {
+      "km_range": "100.000 – 180.000",
+      "symptoms": ["Soğuk çalıştırmada ses", "Motor arıza ışığı"],
+      "level": "Kritik",
+      "score": 10
+    }
+  },
+  "1.2 PureTech": {
+    "brand": "Peugeot",
+    "turbo": true,
+    "risk": "Yağda çalışan triger kayışı aşınması",
+    "details": {
+      "km_range": "60.000 – 120.000",
+      "symptoms": ["Yağ basınç uyarısı", "Motor performans düşüşü"],
+      "level": "Kritik",
+      "score": 10
+    }
+  },
+  "1.5 dCi": {
+    "brand": "Renault",
+    "turbo": false,
+    "risk": "Enjektör ve yatak sarma riski",
+    "details": {
+      "km_range": "120.000 – 200.000",
+      "symptoms": ["Tekleme", "Geç çalışma"],
+      "level": "Yüksek",
+      "score": 5
+    }
+  },
+  "2.0 TDI": {
+    "brand": "Ford",
+    "turbo": true,
+    "risk": "Turbo ve yağ tüketimi riski",
+    "details": {
+      "km_range": "150.000 – 250.000",
+      "symptoms": ["Performans düşüşü", "Turbo sesinde değişiklik"],
+      "level": "Orta",
+      "score": 7
+    }
+  }
+}
+

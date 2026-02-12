@@ -1,0 +1,274 @@
+{
+  "online_issues": [
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Otomatik", "turbo": true },
+      "issue": "DPF tıkanma riski",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["DPF ışığı yanar", "Performans düşer"],
+      "recommendations": ["Yetkili serviste kontrol ettir", "Kısa mesafe kullanımını azalt"],
+      "id": "on1"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Manuel", "turbo": false },
+      "issue": "Motor yağ tüketimi",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Motor yağ göstergesi düşer", "Egzozdan duman çıkar"],
+      "recommendations": ["Motor yağ seviyesini sık kontrol et", "Yetkili serviste kontrol ettir"],
+      "id": "on2"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Manuel", "turbo": true },
+      "issue": "Turbo wastegate arızası riski",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Performans düşer", "Turbo sesi değişir"],
+      "recommendations": ["Yetkili serviste turbo kontrolü", "Motor yağı düzenli değiştir"],
+      "id": "on3"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Otomatik", "turbo": true },
+      "issue": "Bujilerde erken aşınma",
+      "level": "Orta",
+      "score": 2,
+      "symptoms": ["Motor zor çalışır", "Yakıt tüketimi artar"],
+      "recommendations": ["Bujileri değiştir", "Yakıt kalitesini artır"],
+      "id": "on4"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Otomatik", "turbo": false },
+      "issue": "EGR tıkanması",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Motor performansı düşer", "Check engine ışığı yanar"],
+      "recommendations": ["EGR vanasını temizlet", "Yetkili serviste kontrol ettir"],
+      "id": "on5"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "DSG", "turbo": true },
+      "issue": "Kavrama arızası riski",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Vites geçişleri sert", "Motor devirlenmesi anormal"],
+      "recommendations": ["DSG yağını değiştir", "Yetkili serviste kontrol ettir"],
+      "id": "on6"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "DSG", "turbo": true },
+      "issue": "Turbo yağ sızıntısı",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Motor yağı düşer", "Turbo sesi değişir"],
+      "recommendations": ["Turbo contalarını kontrol ettir", "Motor yağı seviyesini sık takip et"],
+      "id": "on7"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Manuel", "turbo": true },
+      "issue": "Supap karbon birikimi",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Motor düşük devirde titrer", "Performans düşer"],
+      "recommendations": ["Supap temizliği yaptır", "Motoru yüksek devirde çalıştır"],
+      "id": "on8"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Manuel", "turbo": false },
+      "issue": "Enjektör arızası riski",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Motor zor çalışır", "Performans düşer"],
+      "recommendations": ["Enjektörleri değiştir veya temizlet", "Yakıt filtresini değiştir"],
+      "id": "on9"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Egzoz sistemi kaçakları",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Egzoz sesi artar", "Yakıt tüketimi yükselir"],
+      "recommendations": ["Egzoz hattını kontrol ettir", "Kaçakları gider"],
+      "id": "on10"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Otomatik", "turbo": true },
+      "issue": "DPF sensör arızası",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["DPF ışığı yanar", "Performans düşer"],
+      "recommendations": ["Sensörü değiştir", "Yetkili serviste kontrol ettir"],
+      "id": "on11"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Manuel", "turbo": true },
+      "issue": "Hava filtresi tıkanması",
+      "level": "Orta",
+      "score": 2,
+      "symptoms": ["Motor düşük performans gösterir", "Yakıt tüketimi artar"],
+      "recommendations": ["Hava filtresini değiştir"],
+      "id": "on12"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "DSG", "turbo": true },
+      "issue": "Şanzıman yazılım güncellemesi gerekli",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Vites geçişleri sert", "Performans düşer"],
+      "recommendations": ["Yetkili serviste yazılım güncellemesi"],
+      "id": "on13"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Otomatik", "turbo": true },
+      "issue": "Turbo manifold kaçak riski",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Turbo sesi değişir", "Performans düşer"],
+      "recommendations": ["Manifold contalarını değiştir"],
+      "id": "on14"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Yakıt pompası arızası riski",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Motor zor çalışır", "Performans düşer"],
+      "recommendations": ["Pompayı değiştir"],
+      "id": "on15"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Manuel", "turbo": false },
+      "issue": "Triger kayışı bakımı gerekli",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Motor sesli çalışır", "Performans düşer"],
+      "recommendations": ["Triger kayışını değiştir"],
+      "id": "on16"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Manuel", "turbo": true },
+      "issue": "Turbo gecikme sorunu",
+      "level": "Orta",
+      "score": 4,
+      "symptoms": ["Performans düşer", "Turbo sesi değişir"],
+      "recommendations": ["Turbo temizliği yaptır"],
+      "id": "on17"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "DSG", "turbo": true },
+      "issue": "Katalizör tıkanması riski",
+      "level": "Yüksek",
+      "score": 5,
+      "symptoms": ["Motor performansı düşer", "Egzoz emisyonu artar"],
+      "recommendations": ["Katalizörü değiştir"],
+      "id": "on18"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Otomatik", "turbo": true },
+      "issue": "Enjektör yazılım güncellemesi",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Motor zor çalışır", "Performans düşer"],
+      "recommendations": ["Serviste güncelleme yaptır"],
+      "id": "on19"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Soğutma sıvısı seviyesini kontrol et",
+      "level": "Düşük",
+      "score": 1,
+      "symptoms": ["Motor sıcaklığı artabilir"],
+      "recommendations": ["Sıvıyı kontrol et"],
+      "id": "on20"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Manuel", "turbo": false },
+      "issue": "Yakıt filtresi tıkanması",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Motor zor çalışır", "Performans düşer"],
+      "recommendations": ["Yakıt filtresini değiştir"],
+      "id": "on21"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Manuel", "turbo": true },
+      "issue": "Hava akışı sensörü arızası",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Motor düşük performans gösterir", "Yakıt tüketimi artar"],
+      "recommendations": ["Sensörü değiştir"],
+      "id": "on22"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "DSG", "turbo": true },
+      "issue": "Turbo yağ seviyesi düşük",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Turbo sesi değişir", "Performans düşer"],
+      "recommendations": ["Yağ seviyesini kontrol et", "Serviste yağ değişimi"],
+      "id": "on23"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Otomatik", "turbo": true },
+      "issue": "Motor yazılım güncellemesi",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Yakıt tüketimi artar", "Performans düşer"],
+      "recommendations": ["Yetkili serviste güncelleme"],
+      "id": "on24"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Otomatik", "turbo": true },
+      "issue": "Egzoz gazı sensörü arızası",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Emisyon artar", "Performans düşer"],
+      "recommendations": ["Sensörü değiştir"],
+      "id": "on25"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Manuel", "turbo": false },
+      "issue": "Subap ayarları kontrol edilmeli",
+      "level": "Orta",
+      "score": 2,
+      "symptoms": ["Motor düşük performans gösterir"],
+      "recommendations": ["Serviste ayar yaptır"],
+      "id": "on26"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Manuel", "turbo": true },
+      "issue": "Turbo intercooler temizliği",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Turbo performansı düşer"],
+      "recommendations": ["Temizliği yaptır"],
+      "id": "on27"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "DSG", "turbo": true },
+      "issue": "Yakıt enjeksiyon sensörü arızası",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["Yakıt tüketimi artar"],
+      "recommendations": ["Sensörü değiştir"],
+      "id": "on28"
+    },
+    {
+      "trigger": { "fuel": "Dizel", "gearbox": "Otomatik", "turbo": false },
+      "issue": "Partikül filtresi bakımı",
+      "level": "Orta",
+      "score": 3,
+      "symptoms": ["DPF ışığı yanar"],
+      "recommendations": ["Filtreyi temizlet"],
+      "id": "on29"
+    },
+    {
+      "trigger": { "fuel": "Benzin", "gearbox": "Manuel", "turbo": true },
+      "issue": "Hava giriş borusu sızıntısı",
+      "level": "Orta",
+      "score": 2,
+      "symptoms": ["Motor düşük performans gösterir"],
+      "recommendations": ["Boruyu değiştir"],
+      "id": "on30"
+    }
+  ]
+}

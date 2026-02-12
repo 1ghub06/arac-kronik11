@@ -1,0 +1,33 @@
+{
+  "DQ200": {
+    "type": "DSG",
+    "gears": 7,
+    "known_issues": [
+      {
+        "issue": "Mekatronik arızası",
+        "level": "Kritik",
+        "score": 8
+      },
+      {
+        "issue": "Kavrama aşınması",
+        "level": "Orta",
+        "score": 5
+      }
+    ],
+    "used_in": ["Volkswagen", "Audi", "Skoda", "Seat"],
+    "years": [2008, 2016]
+  },
+
+  "ZF8HP": {
+    "type": "Otomatik",
+    "gears": 8,
+    "known_issues": [
+      {
+        "issue": "Yağ değişimi ihmal edilirse sarsıntı",
+        "level": "Orta",
+        "score": 4
+      }
+    ],
+    "used_in": ["BMW", "Jaguar", "Land Rover"]
+  }
+}
